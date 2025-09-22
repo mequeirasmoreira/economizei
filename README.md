@@ -1,36 +1,49 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 💰 Economizei  
 
-## Getting Started
+**Sistema inteligente de gerenciamento financeiro pessoal**  
 
-First, run the development server:
+O **Economizei** é uma plataforma pensada para quem quer **organizar suas finanças de forma simples, visual e automatizada**.  
+Além de registrar gastos, você pode conectar suas contas, receber alertas personalizados e visualizar insights que ajudam a economizar de verdade.  
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+---
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🚀 Funcionalidades Principais  
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- Registrar **gastos, entradas e despesas recorrentes**  
+- **Integração com contas bancárias e cartões de crédito**  
+- Buscador rápido de **transações e pagamentos**  
+- **Alertas inteligentes via Telegram/WhatsApp** para vencimentos e gastos fora do padrão  
+- Cadastro de **contas com foto, categoria e tags**  
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+## 🌟 Diferenciais da Plataforma  
 
-To learn more about Next.js, take a look at the following resources:
+- 📊 **Dashboard inteligente** com gráficos, comparativos mensais e previsão de saldo futuro  
+- 🤖 **Assistente financeiro com IA**: sugere cortes de gastos, metas personalizadas e investimentos simples  
+- 🔔 **Alertas preditivos**: receba aviso antes de extrapolar limites definidos por você  
+- 🎯 **Metas financeiras**: acompanhe progresso de objetivos como viagens, compras ou reserva de emergência  
+- 🔎 **OCR para faturas e notas fiscais**: cadastro automático de despesas via reconhecimento de texto  
+- 🌍 **Modo compartilhado**: gerencie finanças em grupo (família, casal ou sociedade)  
+- 🔒 **Segurança avançada** com autenticação em duas etapas e criptografia ponta a ponta  
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+---
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 📅 Roadmap  
 
-## Deploy on Vercel
+- Integração com **APIs de bancos brasileiros (Open Finance)**  
+- Exportação de relatórios em **PDF/Excel**  
+- Lançamento do **app mobile (Android e iOS)**  
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+---
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 🤝 Contribuindo  
+
+Contribuições são bem-vindas!  
+Sugestões, melhorias e novos recursos podem ser enviados via **Pull Request** ou abertos como **Issues**.  
+
+---
+
+## 📌 Licença  
+
+Este projeto está sob a licença **MIT**.  
